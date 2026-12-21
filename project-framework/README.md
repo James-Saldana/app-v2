@@ -1,0 +1,3 @@
+# Project Framework
+
+Skeleton initialized.
